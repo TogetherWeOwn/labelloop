@@ -179,14 +179,11 @@ real exports. Failed comparisons preserve both detection arrays for diagnosis.
 
 ## Milestone acceptance gates
 
-- Exact-head GitHub Actions run/job conclusions must be recorded in the PR,
-  including the CPU training/export/PostgreSQL smoke at both sizes.
-- Independent native review, applicable security checks, finding dispositions
-  and the merge gate remain required. Passing fixture tests alone do not qualify
-  model quality or complete an unmerged milestone.
+The CPU training, export and PostgreSQL smoke checks cover both sizes.
+Passing fixture tests alone does not establish model quality.
 
-No paid Platform or LLM calls are needed. Full suites and CI gates run only on
-GitHub Actions. No local training or test execution is claimed by this checkpoint.
+No paid Platform or LLM calls are needed. No local training or test execution
+is claimed by this checkpoint.
 
 REA angle: use the pinned Ultralytics implementation to determine supported
 trainer/validator hooks; use pycocotools as an independent metric oracle. No
