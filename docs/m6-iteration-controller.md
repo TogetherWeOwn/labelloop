@@ -206,8 +206,8 @@ source/policy/reference/teacher/recipe invalidation; crash/cancel/uncertain
 intent; isolated recipe failure and explicit retains; bounded rounds and renewal;
 correction-history preservation; scoped stop/pause signals; and fail-closed paid
 stage authorization. Pickle round-trips use only self-generated fixture values,
-not untrusted input or a recommended persistence format. Full suites and strict
-typing run on GitHub Actions only, with no paid calls.
+not untrusted input or a recommended persistence format. GitHub Actions runs
+the tests and strict typing checks without paid calls.
 
 The integrator still owns real job/store CAS and leases, typed receipt validators,
 M3 annotation/audit sinks, durable budget dispatch, M4 Platform reconciliation,
